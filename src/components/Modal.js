@@ -3,13 +3,14 @@ import ReactDOM from 'react-dom';
 import Pagination from './Pagination';
 
 const Modal = props => {
+  const artists = props.artists || [];
   const [current, setCurrent] = useState(1);
   const [perPage] = useState(10);
 
   // Get current artists
   const end = current * perPage;
   const start = end - perPage;
-  const currentPage = props.artists.slice(start, end);
+  const currentPage = artists.slice(start, end);
   const paginate = page => setCurrent(page);
 
   const renderArtists = () => {
@@ -43,7 +44,7 @@ const Modal = props => {
           <Pagination
             current={current}
             perPage={perPage}
-            totalArtists={props.artists.length}
+            totalArtists={artists.length}
             paginate={paginate}
           />
         </div>
