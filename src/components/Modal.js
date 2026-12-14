@@ -38,7 +38,7 @@ const Modal = props => {
         <div className='header'>Artists</div>
         <div className='content'>
           {props.content}
-          <div className='ui five cards'>{renderArtists()}</div>
+          <div className='ui five doubling cards'>{renderArtists()}</div>
         </div>
         <div className='actions'>
           <Pagination

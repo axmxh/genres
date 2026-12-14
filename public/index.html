@@ -13,6 +13,17 @@
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/semantic-ui/2.4.1/semantic.min.css"
     />
+    <style>
+      .ui.cards > .card > .content > .header {
+        overflow-wrap: break-word;
+        word-break: break-word;
+      }
+      @media only screen and (max-width: 767px) {
+        .ui.eight.doubling.cards > .card {
+          width: calc(50% - 2em);
+        }
+      }
+    </style>
     <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
     <title>Deezer Genres</title>
   </head>

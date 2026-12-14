@@ -49,7 +49,7 @@ class Genres extends Component {
       <GenresContainer>
         <div className='ui grid'>
           <h2 className='ui header'>Select Genre</h2>
-          <div className='ui eight cards'>{this.renderGenres()}</div>
+          <div className='ui eight doubling cards'>{this.renderGenres()}</div>
         </div>
       </GenresContainer>
     );
